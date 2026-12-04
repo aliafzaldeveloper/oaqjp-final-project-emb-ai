@@ -1,0 +1,5 @@
+python3
+>>> from EmotionDetection import emotion_detector
+>>> emotion_detector("I hate working long hours")
+# Live Watson response: inspect the returned five scores.
+# The course exercise expects dominant_emotion to be 'anger' for this sentence.
